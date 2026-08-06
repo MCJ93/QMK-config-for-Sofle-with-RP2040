@@ -30,3 +30,4 @@
 #define POINTING_DEVICE_TASK_THROTTLE_MS 10  // Adjust global throttle if needed
 #define SPLIT_POINTING_ENABLE
 #define POINTING_DEVICE_RIGHT
+#define POINTING_DEVICE_INVERT_Y

@@ -49,7 +49,7 @@ enum custom_keycodes {
     KC_JOY_TOG
 };
 
-static bool joystick_enabled = true;
+static bool joystick_enabled = false;
 
 const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     /*
@@ -95,7 +95,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     KC_TRNS, KC_F11, KC_F12, KC_TRNS, KC_TRNS, KC_TRNS,                     KC_SLSH, KC_BSLS, KC_MINS, KC_LBRC, KC_RBRC, KC_EQL,
     KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_CAPS,                   KC_TRNS, KC_UP, KC_SCLN, KC_QUOT, KC_SLSH, KC_BSLS,
     KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_LEFT, KC_DOWN, KC_RGHT, KC_TRNS,KC_TRNS, KC_TRNS,
-    KC_LGUI, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,                            KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS
+    KC_LGUI, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,                            KC_TRNS, KC_TRNS, MS_BTN1, MS_BTN3, MS_BTN2
 ),
 /* RAISE
  * ,----------------------------------------.                    ,-----------------------------------------.
